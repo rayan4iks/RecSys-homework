@@ -1,0 +1,7 @@
+.idea/
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/ml-1m.zip
+results/*.csv
