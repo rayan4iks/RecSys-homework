@@ -3,5 +3,9 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+.pytest_cache/
 data/ml-1m.zip
+data/ml-1m/
 results/*.csv
+!results/evaluation_metrics_all_models.csv
+models/*.npz
